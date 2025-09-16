@@ -1,0 +1,18 @@
+[project]
+name = "mcp-git"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=25.1.0",
+    "fastapi>=0.116.1",
+    "google-genai>=1.37.0",
+    "langgraph>=0.6.7",
+    "mcp>=1.14.0",
+    "mcp-toolbox>=0.1.7",
+    "psycopg2-binary>=2.9.10",
+    "pylint>=3.3.8",
+    "python-dotenv>=1.1.1",
+    "toolbox-langchain>=0.5.0",
+]
